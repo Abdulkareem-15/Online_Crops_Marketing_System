@@ -1,0 +1,197 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 60px;
+    background-color: darkcyan;
+    transition: width 0.3s;
+    overflow-x: hidden;
+    padding-top: 20px;
+    color: white;
+    z-index: 1000;
+}
+
+.sidebar:hover {
+    width: 220px;
+}
+
+.sidebar .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #ffffff22;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 20px auto;
+}
+
+.sidebar .avatar span {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar:hover .avatar span {
+    opacity: 1;
+    margin-left: 10px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.sidebar a i {
+    min-width: 30px;
+    text-align: center;
+}
+
+.sidebar a span {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+.sidebar:hover a span {
+    opacity: 1;
+    margin-left: 10px;
+}
+
+.sidebar a:hover {
+    background-color: #1e7035;
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    flex-direction: column;
+    padding-left: 20px;
+}
+.sidebar:hover .dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+/* Content Area */
+.content {
+    margin-left: 70px;
+    padding: 20px;
+    transition: margin-left 0.3s;
+}
+
+.sidebar:hover ~ .content {
+    margin-left: 230px;
+}
+
+/* Mobile toggle button */
+.toggle-btn {
+    display: none;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background-color: #2b9348;
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 8px 12px;
+    z-index: 1100;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 0;
+    }
+
+    .sidebar.open {
+        width: 220px;
+    }
+
+    .sidebar a span,
+    .sidebar .avatar span {
+        opacity: 1;
+    }
+
+    .toggle-btn {
+        display: block;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+
+    .sidebar.open ~ .content {
+        margin-left: 220px;
+    }
+}
+
+/* ===== Form Styling ===== */
+form {
+    max-width: 600px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="file"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background-color: yellow;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: blue;
+}
+
+/* Optional: Image preview */
+#preview {
+    max-width: 100%;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: none;
+}

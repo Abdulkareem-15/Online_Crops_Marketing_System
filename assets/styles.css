@@ -1,0 +1,128 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: 
+        linear-gradient(120deg, rgba(248,250,252,0.85) 0%, rgba(224,231,255,0.85) 100%),
+        url('background.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(30, 41, 59, 0.08);
+  padding: 32px;
+}
+
+h1, h2, h3 {
+  color: #3a5a40;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+button, .btn {
+  background: linear-gradient(90deg, #38b6ff 0%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(56, 182, 255, 0.08);
+}
+
+button:hover, .btn:hover {
+  background: linear-gradient(90deg, #4f8cff 0%, #38b6ff 100%);
+  box-shadow: 0 4px 16px rgba(56, 182, 255, 0.16);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #bcd0ee;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #f7fafc;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #38b6ff;
+  outline: none;
+}
+
+.card {
+  background: #f1f5f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.06);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+a {
+  color: #38b6ff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #2563eb;
+}
+
+/* Form styles */
+.form-container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(7, 1, 1, 0.1);
+}
+
+input, select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #080000;
+}
+
+button {
+    width: 100%;
+    background: blue;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error {
+    color:blue;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 16px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}
